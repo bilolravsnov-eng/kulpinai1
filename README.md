@@ -28,7 +28,7 @@ If the server is offline, browsing uses a snapshot of the products from the last
 - Product photos are generated illustrations stored in public/images. Replace with accurate product photography before commercial use.
 - Demo delivery costs are 15,000 UZS for Tashkent city and 30,000 UZS for Tashkent region. Edit src/delivery.js to change them. Box weights are unspecified and excluded from kilograms.
 - Checkout records a pending demo order and displays the returned ID. No payment is processed. No card or bank credentials are requested. The paid count excludes demo orders. Real transactions require a secure backend and an authorized provider with verified payment events.
-- The phone cards are hidden behind configuration until each owner authorizes display. Set VITE_PHONE_1 and VITE_PHONE_2 in .env.local only for approved public numbers, then restart Vite. VITE_ values are public. Address and map await verification.
+- Public contact numbers are in .env.production. VITE_PHONE_1 and VITE_PHONE_2 are visible to visitors. Rebuild after changes. Address and map await verification.
 - Uzbek is the default. Locale files are under src/locales. Cart, favorites, language and theme are stored locally. The app uses browser history routing. A static host needs an index.html fallback for deep links.
 
 ## Checks
